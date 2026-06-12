@@ -1,16 +1,21 @@
-## Hi there 👋
+```go
+# SOMNICULOSUS 👋
 
-<!--
-**Swapnil-Sinha81/Swapnil-Sinha81** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+* [SDE ⚙️] [Distributed Systems 🌐] [Hybrid AI 🤖]
+* [Data Structures 🧩] [Backend Dev 🔧]
 
-Here are some ideas to get you started:
+- 🔭 I’m currently working on **Distributed Systems**
+- 💬 Ask me about: **C/C++, Python, MERN, Agentic AI + Classical AI**
+- 📫 How to reach me: swapnilsinha81@gmail.com
+- ⚡ Fun fact: I ❤️ understanding systems from ground up
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Core 🧠
+* [System Design 👾] [Scalable Architectures ⚙️]
+
+### Cloud ☁️
+* [Azure 🟦] [ADF 🏭] [Databricks 🔻]
+* [Docker 🐋] [Kubernetes 🚢]
+
+### Deploy 🚀
+* [Firebase 〽️] [Vercel ▴] [Heroku 🟪]
+```
